@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+kumpul/*.zip
+tools/node_modules/
+tools/toc_items.json
+
+# Catatan pribadi (tetap ada di laptop, tidak diunggah ke GitHub)
+CLAUDE.md
+LANGKAH_SELANJUTNYA.md
+konsultasi/
+PETA_KETENTUAN_UAS.md
+CATATAN_PROGRESS.md
+
+# Tidak wajib di GitHub (laporan dikumpulkan lewat ZIP)
+laporan/
+docs/
+kumpul/
+
+# Cadangan versi lama dan file kerja
+**/versi_sebelumnya*/
+output/charts_versi_sebelumnya*/
+presentasi/versi_sebelumnya*/
+poster/charts/
+poster/charts_v4/
+poster/poster_A3.html
+poster/poster_A3_v4.html
+poster/*_v4.pdf
+poster/*_v4.png
+poster/contoh_baris_dampak*.png
+poster/Poster A3 Galon AZ-39 fix*.pdf
+scripts/04_poster.py
+scripts/poster_v4.py
+scripts/ilustrasi_poster.py

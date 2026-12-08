@@ -1,0 +1,31 @@
+=== 1. Struktur data mentah ===
+Jumlah baris: 1000 | Jumlah kolom: 9
+[OK  ] Nama dan urutan 9 kolom sesuai
+[OK  ] Jumlah record 1.000
+
+=== 2. Data kosong dan duplikat ===
+Sel kosong per kolom: {'id_pesanan': 0, 'tanggal_pesanan': 0, 'kode_pelanggan': 0, 'jenis_galon': 0, 'jumlah_galon_dipesan': 0, 'galon_dipakai': 0, 'galon_kembali': 0, 'total_harga': 0, 'nama_karyawan': 0}
+[OK  ] Tidak ada sel kosong
+[OK  ] Tidak ada baris duplikat
+[OK  ] id_pesanan unik
+
+=== 3. Validasi aturan data ===
+[OK  ] Tanggal awal 20 Feb 2025
+[OK  ] Tanggal akhir 3 Apr 2025
+[OK  ] Ada 43 hari transaksi
+[OK  ] Jenis galon hanya AZ, VIT, CLEO
+[OK  ] Jumlah galon dipesan minimal 1
+[OK  ] Tidak ada nilai negatif
+[OK  ] Galon dipinjamkan tidak melebihi galon dipesan
+[OK  ] VIT dan CLEO maksimal 5 galon per pesanan
+[OK  ] Hanya 1 pesanan 10 galon (C029, 31 Mar 2025)
+[OK  ] K01 dan K02 bergantian sampai hari ke-33
+[OK  ] K03 sendiri mulai hari ke-34
+[OK  ] Kode NN unik setiap kemunculan (58 transaksi)
+
+=== 4. Transformasi ===
+Rename kolom nama_karyawan -> kode_karyawan
+id_pesanan diubah menjadi teks 4 digit (contoh: 0001)
+Teks kategori dirapikan (spasi dibuang, huruf besar)
+
+Disimpan: data/dataset_clean.csv (1000 baris, 9 kolom)

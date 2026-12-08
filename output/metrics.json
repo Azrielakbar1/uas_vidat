@@ -1,0 +1,204 @@
+{
+  "kpi": {
+    "total_pesanan": 1000,
+    "total_galon": 2285,
+    "rata_galon_per_transaksi": 2.29,
+    "galon_belum_kembali": 674,
+    "pct_belum_kembali": 29.5,
+    "galon_dipinjamkan": 373,
+    "transaksi_kurang_kembali": 360,
+    "transaksi_lebih_kembali": 84,
+    "galon_lebih_kembali": 126,
+    "total_omzet": 21482000,
+    "jumlah_hari": 43,
+    "pelanggan_terdaftar": 90,
+    "transaksi_nn": 58
+  },
+  "i1": {
+    "trx_pinjam": 159,
+    "pct_trx_pinjam": 15.9,
+    "blm_pinjam": 373,
+    "pct_blm_dari_pinjam": 55.3,
+    "pct_belum_kembali_tukar": 15.7,
+    "blm_tukar": 301,
+    "galon_tukar": 1912,
+    "pelanggan_pinjam": 67,
+    "pct_blm_dari_tukar": 44.7,
+    "pinjam_lama": 317,
+    "pct_pinjam_lama": 85.0,
+    "pelanggan_pinjam_berulang": 33,
+    "top_peminjam": "C032",
+    "top_peminjam_kali": 13
+  },
+  "i2": {
+    "galon_p1": 1085,
+    "galon_p2": 1200,
+    "omzet_p1": 11305500,
+    "omzet_p2": 10176500,
+    "chg_galon": 10.6,
+    "chg_omzet": -10.0,
+    "premium_p1": 28.8,
+    "premium_p2": 15.7,
+    "premium_m1": 27.6,
+    "premium_m6": 7.4,
+    "harga_az": 6000,
+    "harga_vit": 21000,
+    "harga_cleo": 23000,
+    "omzet_premium_p1": 6740000,
+    "omzet_premium_p2": 4052000,
+    "pct_omzet_premium": 50.2,
+    "pct_galon_premium": 21.9,
+    "rasio_harga": 3.7
+  },
+  "i3": {
+    "pct_sabtu": 47.1,
+    "pct_hari_lain": 26.9,
+    "jumlah_sabtu": 6,
+    "sabtu_di_atas": 6,
+    "pinjam_sabtu": 85,
+    "pct_pinjam_sabtu": 22.8,
+    "pct_trx_pinjam_sabtu": 25.6,
+    "pct_trx_pinjam_lain": 14.4,
+    "pct_tukar_sabtu": 25.9,
+    "pct_tukar_lain": 14.5,
+    "blm_sabtu": 140,
+    "pct_blm_dari_sabtu": 20.8,
+    "sabtu_min": 30.4,
+    "sabtu_max": 63.0,
+    "selisih_pp": 20.2,
+    "blm_sabtu_nn": 13,
+    "pct_blm_sabtu_nn": 9.3,
+    "pct_sabtu_tanpa_nn": 46.5,
+    "pct_lain_tanpa_nn": 26.8
+  },
+  "i4": {
+    "n_pelanggan": 90,
+    "pct_pelanggan_top10": 11.1,
+    "pct_galon_top10": 43.6,
+    "pct_omzet_top10": 43.9,
+    "pct_blm_top10": 43.3,
+    "blm_top10": 292,
+    "top1_kode": "C032",
+    "top1_blm": 61,
+    "top1_pct": 9.1,
+    "irisan": 8,
+    "irisan_kode": [
+      "C003",
+      "C005",
+      "C008",
+      "C014",
+      "C017",
+      "C025",
+      "C028",
+      "C032"
+    ],
+    "top10_blm_kode": [
+      "C032",
+      "C005",
+      "C014",
+      "C003",
+      "C025",
+      "C008",
+      "C017",
+      "C028",
+      "C036",
+      "C048"
+    ],
+    "top10_blm_nilai": [
+      61,
+      37,
+      35,
+      32,
+      30,
+      27,
+      24,
+      16,
+      15,
+      15
+    ],
+    "pct_trx_top10": 37.5
+  },
+  "i5": {
+    "k01": 13.9,
+    "k02": 18.4,
+    "k03": 14.3,
+    "k01_nosab": 12.3,
+    "k02_nosab": 17.3,
+    "k03_nosab": 13.5,
+    "blm_k02": 135,
+    "galon_k02": 732,
+    "gap_pp": 4.5,
+    "potensi_galon": 33,
+    "trx_per_hari_k01k02": 23.5,
+    "trx_per_hari_k03": 22.4
+  },
+  "finansial": {
+    "harga_galon": 55000,
+    "nilai_blm": 37070000,
+    "nilai_pinjam": 20515000,
+    "nilai_sabtu": 7700000,
+    "nilai_top10": 16060000,
+    "nilai_potensi": 1815000,
+    "omzet_turun": 1129000
+  },
+  "chart": {
+    "mix_minggu": {
+      "1": {
+        "AZ": 72.4,
+        "CLEO": 10.7,
+        "VIT": 16.9
+      },
+      "2": {
+        "AZ": 73.4,
+        "CLEO": 15.0,
+        "VIT": 11.6
+      },
+      "3": {
+        "AZ": 68.3,
+        "CLEO": 13.5,
+        "VIT": 18.2
+      },
+      "4": {
+        "AZ": 78.8,
+        "CLEO": 9.4,
+        "VIT": 11.9
+      },
+      "5": {
+        "AZ": 80.3,
+        "CLEO": 6.6,
+        "VIT": 13.2
+      },
+      "6": {
+        "AZ": 92.6,
+        "CLEO": 4.7,
+        "VIT": 2.7
+      },
+      "7": {
+        "AZ": 100.0,
+        "CLEO": 0.0,
+        "VIT": 0.0
+      }
+    },
+    "per_hari": {
+      "Senin": 29.5,
+      "Selasa": 27.5,
+      "Rabu": 26.6,
+      "Kamis": 24.3,
+      "Jumat": 26.6,
+      "Sabtu": 47.1,
+      "Minggu": 26.2
+    },
+    "distribusi_jumlah": {
+      "1": 344,
+      "2": 289,
+      "3": 207,
+      "4": 82,
+      "5": 58,
+      "6": 19,
+      "10": 1
+    }
+  },
+  "distribusi": {
+    "pct_1_3_galon": 84.0
+  }
+}

@@ -1,0 +1,45 @@
+[theme]
+base = "light"
+showWidgetBorder = true
+baseRadius = "10px"
+
+# Tipografi: dua typeface dengan peran jelas
+# - Bricolage Grotesque: judul dan angka besar (berkarakter)
+# - Geist: teks isi, label, tabel (netral)
+# Skala tipe (base 14px, rasio sekitar 1,25): 12 / 14 / 18 / 22 / 28 px
+font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"
+headingFont = "Bricolage Grotesque:https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&display=swap"
+baseFontSize = 14
+headingFontSizes = ["28px", "22px", "18px", "15px", "14px", "14px"]
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+metricValueFontSize = "28px"
+metricValueFontWeight = 700
+
+# Tema terang: palet poster (Midnight Navy, Dark Blue, Sunset Orange)
+[theme.light]
+primaryColor = "#2F5FA7"
+backgroundColor = "#F2F5FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0E1B36"
+borderColor = "#DDE3EC"
+orangeColor = "#FF6B35"
+blueColor = "#2F5FA7"
+grayColor = "#5A6478"
+linkColor = "#2F5FA7"
+chartCategoricalColors = ["#2F5FA7", "#1BA39C", "#7A5AC8", "#FF6B35", "#C3CAD6"]
+
+# Tema gelap: hue sama, langkah lebih terang, divalidasi terhadap kartu #161B22
+[theme.dark]
+primaryColor = "#4C80D0"
+backgroundColor = "#0D1117"
+secondaryBackgroundColor = "#161B22"
+textColor = "#E6EAF0"
+borderColor = "#2A313C"
+orangeColor = "#F5652F"
+blueColor = "#4C80D0"
+grayColor = "#8B95A3"
+linkColor = "#7FA6E3"
+chartCategoricalColors = ["#4C80D0", "#26A88A", "#9C84E6", "#F5652F", "#6B7685"]
+
+[client]
+toolbarMode = "viewer"
