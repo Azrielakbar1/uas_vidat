@@ -33,3 +33,6 @@ poster/Poster A3 Galon AZ-39 fix*.pdf
 scripts/04_poster.py
 scripts/poster_v4.py
 scripts/ilustrasi_poster.py
+
+# Dataset tidak diunggah ke GitHub (arahan saat konsultasi)
+data/

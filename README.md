@@ -19,7 +19,7 @@ Depo air isi ulang AZ-39 mencatat pesanan di buku manual. Galon pinjaman ke pela
 | Atribut | id_pesanan, tanggal_pesanan, kode_pelanggan, jenis_galon (AZ, VIT, CLEO), jumlah_galon_dipesan, galon_dipakai, galon_kembali, total_harga, kode_karyawan |
 | Privasi | Pelanggan dan karyawan sudah dianonimkan (C001, NN001, K01) |
 
-File: `data/dataset_raw.csv` (mentah), `data/dataset_clean.csv` (bersih), `data/dataset_processed.csv` (dengan 11 kolom turunan).
+Dataset tidak disertakan di repository ini. Script membaca file `data/dataset_raw.csv`, lalu menghasilkan `data/dataset_clean.csv` dan `data/dataset_processed.csv` dengan 11 kolom turunan.
 
 ## Tools
 
@@ -74,7 +74,7 @@ Nilai dihitung dengan harga galon kosong Rp55.000. Angka dampak saling tumpang t
 ## Struktur folder
 
 ```
-data/          dataset mentah, bersih, dan olahan
+data/          dataset, tidak diunggah ke repository
 scripts/       01_cleaning, 02_processing, 03_charts, 05_buat_zip
 dashboard/     app.py (Streamlit) dan data_utils.py
 output/        metrics.json, tabel ringkasan, grafik
